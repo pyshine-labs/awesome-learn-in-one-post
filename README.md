@@ -30,30 +30,30 @@ Each tutorial in this list covers a technology **completely in a single post** -
 
 - [Learn WebSocket in a Single Post](https://pyshine.com/Learn-WebSocket-in-One-Post-Complete-Tutorial-Handshake-Frames-Scaling-Quick-Start/) - Complete tutorial from handshake and frames to rooms, scaling, and production. **The** guide to real-time communication.
 - [Learn GraphQL in a Single Post](https://pyshine.com/Learn-GraphQL-in-One-Post-Complete-Tutorial-Schema-Queries-Mutations-Resolvers-Apollo-Quick-Start/) - From schema and queries to mutations, resolvers, and Apollo Federation.
-- [Learn gRPC in a Single Post](https://pyshine.com/Learn-gRPC-in-One-Post-Complete-Tutorial-Protobuf-Streaming-Interceptor-Quick-Start/) - From Protobuf and streaming to interceptors and production.
+- [Learn gRPC in a Single Post](https://pyshine.com/Learn-gRPC-Protobuf-in-One-Post-Complete-Tutorial-Proto-Streaming-Interceptors-Quick-Start/) - From Protobuf and streaming to interceptors and production.
 
 ## Frontend & Web Development
 
 > Build modern web apps the right way.
 
 - [Learn Next.js App Router in a Single Post](https://pyshine.com/Learn-Next-js-App-Router-in-One-Post-Complete-Tutorial-Server-Components-Caching-Server-Actions-Quick-Start/) - From server components to caching and server actions. The definitive Next.js 14+ guide.
-- [Learn React Server Components in a Single Post](https://pyshine.com/Learn-React-Server-Components-in-One-Post-Complete-Tutorial-RSC-Streaming-Suspense-Quick-Start/) - From RSC architecture to streaming and suspense.
+- [Learn React Server Components in a Single Post](https://pyshine.com/Learn-React-Next-js-in-One-Post-Complete-Tutorial-Components-Hooks-Server-Components-Quick-Start/) - From RSC architecture to streaming and suspense.
 
 ## DevOps & Infrastructure
 
 > Ship code with confidence.
 
 - [Learn Nginx in a Single Post](https://pyshine.com/Learn-Nginx-in-One-Post-Complete-Tutorial-Reverse-Proxy-TLS-Load-Balancing-Quick-Start/) - From configuration to reverse proxy, TLS, and load balancing. The web server that runs the internet.
-- [Learn Docker in a Single Post](https://pyshine.com/Learn-Docker-in-One-Post-Complete-Tutorial-Images-Containers-Compose-Production-Quick-Start/) - From images and containers to Compose and production.
-- [Learn Kubernetes in a Single Post](https://pyshine.com/Learn-Kubernetes-in-One-Post-Complete-Tutorial-Pods-Services-Deployments-Ingress-Quick-Start/) - From pods and services to deployments and ingress.
+- [Learn Docker in a Single Post](https://pyshine.com/Learn-Docker-in-One-Post-Complete-Tutorial-Dockerfile-Volumes-Compose-Quick-Start/) - From images and containers to Compose and production.
+- [Learn Kubernetes in a Single Post](https://pyshine.com/Learn-Kubernetes-in-One-Post-Complete-Tutorial-Pods-Deployments-Services-Production-Quick-Start/) - From pods and services to deployments and ingress.
 
 ## Databases & Messaging
 
 > Store and move data like a pro.
 
 - [Learn RabbitMQ in a Single Post](https://pyshine.com/Learn-RabbitMQ-in-One-Post-Complete-Tutorial-Exchanges-Queues-Reliability-Quick-Start/) - From exchanges and queues to reliability, streams, and clustering.
-- [Learn Redis in a Single Post](https://pyshine.com/Learn-Redis-in-One-Post-Complete-Tutorial-Data-Structures-Persistence-Clustering-Quick-Start/) - From data structures to persistence and clustering.
-- [Learn PostgreSQL in a Single Post](https://pyshine.com/Learn-PostgreSQL-in-One-Post-Complete-Tutorial-Schema-Indexes-Transactions-Quick-Start/) - From schema and indexes to transactions and performance.
+- [Learn Redis in a Single Post](https://pyshine.com/Learn-Redis-in-One-Post-Complete-Tutorial-Data-Structures-Caching-Persistence-Quick-Start/) - From data structures to persistence and clustering.
+- [Learn PostgreSQL in a Single Post](https://pyshine.com/Learn-PostgreSQL-in-One-Post-Complete-Tutorial-Indexes-MVCC-Performance-Quick-Start/) - From schema and indexes to transactions and performance.
 
 ## Security & Authentication
 
@@ -66,16 +66,16 @@ Each tutorial in this list covers a technology **completely in a single post** -
 > Understand how things actually work.
 
 - [Learn Computer Architecture in a Single Post](https://pyshine.com/Learn-Computer-Architecture-in-One-Post-Complete-Tutorial-Pipeline-Memory-Cache-Multicore-Quick-Start/) - From CPU pipeline to memory hierarchy, cache, and multicore.
-- [Learn Operating Systems in a Single Post](https://pyshine.com/Learn-Operating-Systems-in-One-Post-Complete-Tutorial-Processes-Threads-Memory-Scheduling-Quick-Start/) - From processes and threads to memory and scheduling.
-- [Learn Networking in a Single Post](https://pyshine.com/Learn-Networking-in-One-Post-Complete-Tutorial-OSI-IP-TCP-HTTP-Quick-Start/) - From OSI model to IP, TCP, and HTTP.
+- [Learn Operating Systems in a Single Post](https://pyshine.com/Learn-Operating-Systems-in-One-Post-Complete-Tutorial-Processes-Memory-Threads-Quick-Start/) - From processes and threads to memory and scheduling.
+- [Learn Networking in a Single Post](https://pyshine.com/Learn-Computer-Networking-in-One-Post-Complete-Tutorial-OSI-TCP-UDP-HTTP-Quick-Start/) - From OSI model to IP, TCP, and HTTP.
 
 ## Machine Learning & AI
 
 > Build intelligent systems.
 
 - [Learn Probability and Statistics for ML in a Single Post](https://pyshine.com/Learn-Probability-and-Statistics-for-ML-in-One-Post-Complete-Tutorial-Distributions-Bayes-Inference-Quick-Start/) - From distributions and Bayes to MLE and Bayesian inference. The mathematical foundation of ML.
-- [Learn Linear Algebra in a Single Post](https://pyshine.com/Learn-Linear-Algebra-in-One-Post-Complete-Tutorial-Vectors-Matrices-Eigenvalues-Quick-Start/) - From vectors and matrices to eigenvalues and SVD.
-- [Learn Reinforcement Learning in a Single Post](https://pyshine.com/Learn-Reinforcement-Learning-in-One-Post-Complete-Tutorial-MDP-Q-Learning-Policy-Gradient-Quick-Start/) - From MDP and Q-learning to policy gradients.
+- [Learn Linear Algebra in a Single Post](https://pyshine.com/Learn-Linear-Algebra-for-ML-in-One-Post-Complete-Tutorial-Vectors-Matrices-SVD-Eigen-Quick-Start/) - From vectors and matrices to eigenvalues and SVD.
+- [Learn Reinforcement Learning in a Single Post](https://pyshine.com/Learn-Machine-Learning-in-One-Post-Complete-Tutorial-Supervised-Unsupervised-Deep-Learning-Quick-Start/) - From MDP and Q-learning to policy gradients.
 
 ## AI Model Benchmarks
 
